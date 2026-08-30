@@ -1,0 +1,120 @@
+/* =========================================================
+   NEXORA — ANIMATIONS
+   ========================================================= */
+
+@keyframes fadeIn {
+   from {
+      opacity: 0;
+   }
+
+   to {
+      opacity: 1;
+   }
+}
+
+@keyframes fadeInUp {
+   from {
+      opacity: 0;
+      transform: translateY(30px);
+   }
+
+   to {
+      opacity: 1;
+      transform: translateY(0);
+   }
+}
+
+@keyframes spin {
+   to {
+      transform: rotate(360deg);
+   }
+}
+
+@keyframes pulse {
+
+   0%,
+   100% {
+      opacity: 1;
+   }
+
+   50% {
+      opacity: 0.5;
+   }
+}
+
+@keyframes ping {
+   0% {
+      transform: scale(1);
+      opacity: 0.7;
+   }
+
+   100% {
+      transform: scale(2.2);
+      opacity: 0;
+   }
+}
+
+.animate-fadeIn {
+   animation: fadeIn 0.6s ease both;
+}
+
+.animate-fadeInUp {
+   animation: fadeInUp 0.6s ease both;
+}
+
+.spin {
+   animation: spin 1s linear infinite;
+}
+
+.page-enter {
+   animation: fadeIn 0.5s ease both;
+}
+
+/* Magnetic hover buttons */
+.magnetic {
+   transition: transform 0.2s ease;
+}
+
+/* Typing cursor */
+.typed-cursor {
+   display: inline-block;
+   width: 2px;
+   background: currentColor;
+   margin-left: 3px;
+   animation: blink 0.9s steps(1) infinite;
+}
+
+@keyframes blink {
+   50% {
+      opacity: 0;
+   }
+}
+
+/* Skeleton loading */
+.skeleton {
+   background: linear-gradient(90deg, var(--border-color) 25%, var(--bg) 50%, var(--border-color) 75%);
+   background-size: 200% 100%;
+   animation: skeletonMove 1.4s ease infinite;
+   border-radius: 6px;
+}
+
+@keyframes skeletonMove {
+   0% {
+      background-position: 200% 0;
+   }
+
+   100% {
+      background-position: -200% 0;
+   }
+}
+
+/* Toast slide */
+@keyframes toastIn {
+   from {
+      transform: translateX(120%);
+   }
+
+   to {
+      transform: translateX(0);
+   }
+}

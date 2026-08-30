@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard | Nexora Business Solutions</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/dashboard.css">
+</head>
+
+<body class="dashboard-body">
+  <div id="loading-screen">
+    <div class="loader-logo">NEX<span>O</span>RA</div>
+    <div class="loader-bar"></div>
+  </div>
+
+  <div class="dash-wrap">
+    <!-- ===== SIDEBAR ===== -->
+    <aside class="dash-sidebar">
+      <a href="index.html" class="logo"><span class="logo-main">NEX<span class="full">O</span>RA</span><span
+          class="logo-sub">Business Solutions</span></a>
+      <div class="dash-nav-group">
+        <div class="dash-nav-label">Main</div>
+        <a href="#" class="dash-link active" data-section="overview"><i
+            class="fa-solid fa-gauge"></i><span>Dashboard</span></a>
+        <a href="#" class="dash-link" data-section="analytics"><i
+            class="fa-solid fa-chart-line"></i><span>Analytics</span></a>
+        <a href="#" class="dash-link" data-section="projects"><i
+            class="fa-solid fa-diagram-project"></i><span>Projects</span></a>
+        <a href="#" class="dash-link" data-section="messages"><i
+            class="fa-solid fa-envelope"></i><span>Messages</span></a>
+      </div>
+      <div class="dash-nav-group">
+        <div class="dash-nav-label">Manage</div>
+        <a href="#" class="dash-link" data-section="clients"><i class="fa-solid fa-users"></i><span>Clients</span></a>
+        <a href="#" class="dash-link" data-section="invoices"><i
+            class="fa-solid fa-file-invoice-dollar"></i><span>Invoices</span></a>
+        <a href="#" class="dash-link" data-section="settings"><i class="fa-solid fa-gear"></i><span>Settings</span></a>
+      </div>
+      <div class="dash-nav-group">
+        <div class="dash-nav-label">Session</div>
+        <a href="#" class="dash-link" data-logout><i class="fa-solid fa-right-from-bracket"></i><span>Logout</span></a>
+      </div>
+    </aside>
+
+    <div>
+      <!-- ===== TOPBAR ===== -->
+      <header class="dash-topbar">
+        <div style="display:flex;align-items:center;gap:14px;">
+          <button class="icon-btn sidebar-toggle-btn" id="sidebar-toggle" aria-label="Toggle sidebar"><i
+              class="fa-solid fa-bars"></i></button>
+          <div class="dash-search"><i class="fa-solid fa-magnifying-glass"></i><input type="text"
+              placeholder="Search anything..." id="dash-global-search" aria-label="Search dashboard"></div>
+        </div>
+        <div class="dash-top-actions">
+          <button class="icon-btn" data-open-palette aria-label="Command palette"><i
+              class="fa-solid fa-terminal"></i></button>
+          <button class="icon-btn dark-mode-btn" aria-label="Toggle dark mode"><i
+              class="fa-solid fa-moon theme-icon"></i></button>
+
+          <div class="header-item">
+            <button class="icon-btn" data-dropdown-trigger="notif-dropdown" aria-label="Notifications"><i
+                class="fa-solid fa-bell"></i><span class="badge-dot"></span></button>
+            <div class="dropdown-panel" id="notif-dropdown">
+              <div class="dropdown-head">Notifications <span>Mark all read</span></div>
+              <div class="dropdown-list">
+                <div class="dropdown-item"><i class="fa-solid fa-envelope"></i>
+                  <div>
+                    <p>New message from Priya Sharma</p><span>2 hours ago</span>
+                  </div>
+                </div>
+                <div class="dropdown-item"><i class="fa-solid fa-file-invoice"></i>
+                  <div>
+                    <p>Invoice INV-2003 is overdue</p><span>1 day ago</span>
+                  </div>
+                </div>
+                <div class="dropdown-item"><i class="fa-solid fa-diagram-project"></i>
+                  <div>
+                    <p>Project "AI Customer Support" updated</p><span>2 days ago</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="header-item">
+            <button class="profile-chip" data-dropdown-trigger="profile-dropdown">
+              <div class="profile-avatar" data-user-initial>U</div>
+              <span data-username>User</span>
+              <i class="fa-solid fa-chevron-down" style="font-size:0.7rem;color:var(--text-muted);"></i>
+            </button>
+            <div class="dropdown-panel" id="profile-dropdown">
+              <div class="dropdown-list">
+                <a href="#" class="dropdown-item" data-go-section="settings"><i class="fa-solid fa-user"></i>
+                  <div>
+                    <p>My Profile</p>
+                  </div>
+                </a>
+                <a href="#" class="dropdown-item" data-go-section="settings"><i class="fa-solid fa-gear"></i>
+                  <div>
+                    <p>Settings</p>
+                  </div>
+                </a>
+                <a href="#" class="dropdown-item" data-logout><i class="fa-solid fa-right-from-bracket"></i>
+                  <div>
+                    <p>Logout</p>
+                  </div>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <!-- ===== MAIN CONTENT ===== -->
+      <main class="dash-main">
+
+        <!-- OVERVIEW -->
+        <section class="dash-section active" id="overview">
+          <div class="dash-page-title">
+            <div>
+              <h1>Welcome back, <span data-username>User</span> 👋</h1>
+              <p>Here's what's happening with your business today.</p>
+            </div>
+          </div>
+          <div class="kpi-grid" id="kpi-grid"></div>
+
+          <div class="charts-grid">
+            <div class="widget-card">
+              <div class="widget-head">
+                <h3>Revenue Overview</h3>
+              </div>
+              <div style="position:relative;"><canvas id="revenue-chart-overview"></canvas></div>
+            </div>
+            <div class="widget-card">
+              <div class="widget-head">
+                <h3>Quick Actions</h3>
+              </div>
+              <div class="quick-actions-grid">
+                <button class="quick-action" data-quick="add-project"><i class="fa-solid fa-plus"></i><span>Add
+                    Project</span></button>
+                <button class="quick-action" data-quick="add-client"><i class="fa-solid fa-user-plus"></i><span>Add
+                    Client</span></button>
+                <button class="quick-action" data-quick="new-invoice"><i class="fa-solid fa-file-invoice"></i><span>New
+                    Invoice</span></button>
+                <button class="quick-action" data-quick="view-messages"><i
+                    class="fa-solid fa-envelope-open-text"></i><span>Messages</span></button>
+              </div>
+            </div>
+          </div>
+
+          <div class="widget-card">
+            <div class="widget-head">
+              <h3>Recent Activity</h3>
+            </div>
+            <div id="activity-feed"></div>
+          </div>
+        </section>
+
+        <!-- ANALYTICS -->
+        <section class="dash-section" id="analytics">
+          <div class="dash-page-title">
+            <div>
+              <h1>Analytics</h1>
+              <p>Track revenue, projects, and client growth over time.</p>
+            </div>
+            <div class="range-tabs">
+              <button class="active" data-range="7">7 Days</button>
+              <button data-range="30">30 Days</button>
+              <button data-range="90">90 Days</button>
+              <button data-range="365">1 Year</button>
+            </div>
+          </div>
+          <div class="widget-card">
+            <div class="widget-head">
+              <h3>Revenue Overview</h3>
+            </div>
+            <div style="position:relative;"><canvas id="revenue-chart"></canvas></div>
+          </div>
+          <div class="charts-grid-3">
+            <div class="widget-card" style="grid-column: span 2;">
+              <div class="widget-head">
+                <h3>Project Statistics</h3>
+              </div>
+              <div style="position:relative;"><canvas id="projects-chart"></canvas></div>
+            </div>
+            <div class="widget-card">
+              <div class="widget-head">
+                <h3>Client Growth</h3>
+              </div>
+              <div style="position:relative;"><canvas id="clients-chart"></canvas></div>
+              <div
+                style="display:flex;justify-content:center;gap:14px;margin-top:14px;font-size:0.8rem;flex-wrap:wrap;">
+                <span><i class="fa-solid fa-circle" style="color:#2563EB;"></i> Active</span>
+                <span><i class="fa-solid fa-circle" style="color:#06B6D4;"></i> New</span>
+                <span><i class="fa-solid fa-circle" style="color:#EF4444;"></i> Inactive</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- PROJECTS -->
+        <section class="dash-section" id="projects">
+          <div class="dash-page-title">
+            <div>
+              <h1>Projects</h1>
+              <p>Manage all your ongoing and completed projects.</p>
+            </div>
+          </div>
+          <div class="widget-card">
+            <div class="table-toolbar">
+              <div class="table-search"><i class="fa-solid fa-magnifying-glass"></i><input type="text"
+                  id="projects-search" placeholder="Search projects..."></div>
+              <div class="table-actions">
+                <select class="form-control" id="projects-status-filter" style="width:auto;">
+                  <option value="">All Status</option>
+                  <option value="completed">Completed</option>
+                  <option value="in-progress">In Progress</option>
+                  <option value="pending">Pending</option>
+                </select>
+                <button class="btn btn-primary btn-sm" id="add-project-btn"><i class="fa-solid fa-plus"></i> Add
+                  Project</button>
+              </div>
+            </div>
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Project</th>
+                    <th>Client</th>
+                    <th>Category</th>
+                    <th>Status</th>
+                    <th>Deadline</th>
+                    <th>Budget</th>
+                    <th>Actions</th>
+                  </tr>
+                </thead>
+                <tbody id="projects-tbody"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- MESSAGES -->
+        <section class="dash-section" id="messages">
+          <div class="dash-page-title">
+            <div>
+              <h1>Messages</h1>
+              <p>Messages submitted through the contact form.</p>
+            </div>
+          </div>
+          <div class="widget-card">
+            <div class="msg-tabs">
+              <button class="active" data-tab="unread">Unread</button>
+              <button data-tab="read">Read</button>
+              <button data-tab="archived">Archived</button>
+            </div>
+            <div id="messages-list"></div>
+          </div>
+        </section>
+
+        <!-- CLIENTS -->
+        <section class="dash-section" id="clients">
+          <div class="dash-page-title">
+            <div>
+              <h1>Clients</h1>
+              <p>Manage relationships with all your clients.</p>
+            </div>
+          </div>
+          <div class="widget-card">
+            <div class="table-toolbar">
+              <div class="table-search"><i class="fa-solid fa-magnifying-glass"></i><input type="text"
+                  id="clients-search" placeholder="Search clients..."></div>
+              <div class="table-actions"><button class="btn btn-primary btn-sm" id="add-client-btn"><i
+                    class="fa-solid fa-user-plus"></i> Add Client</button></div>
+            </div>
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Client</th>
+                    <th>Company</th>
+                    <th>Email</th>
+                    <th>Project</th>
+                    <th>Status</th>
+                    <th>Joined</th>
+                    <th>Actions</th>
+                  </tr>
+                </thead>
+                <tbody id="clients-tbody"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- INVOICES -->
+        <section class="dash-section" id="invoices">
+          <div class="dash-page-title">
+            <div>
+              <h1>Invoices</h1>
+              <p>Track and generate invoices for your clients.</p>
+            </div>
+          </div>
+          <div class="widget-card">
+            <div class="table-toolbar">
+              <div class="table-search"><i class="fa-solid fa-magnifying-glass"></i><input type="text"
+                  id="invoices-search" placeholder="Search invoices..."></div>
+              <div class="table-actions"><button class="btn btn-primary btn-sm" id="add-invoice-btn"><i
+                    class="fa-solid fa-plus"></i> New Invoice</button></div>
+            </div>
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Invoice ID</th>
+                    <th>Client</th>
+                    <th>Date</th>
+                    <th>Amount</th>
+                    <th>Status</th>
+                    <th>Actions</th>
+                  </tr>
+                </thead>
+                <tbody id="invoices-tbody"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- SETTINGS -->
+        <section class="dash-section" id="settings">
+          <div class="dash-page-title">
+            <div>
+              <h1>Settings</h1>
+              <p>Manage your profile, appearance, and notifications.</p>
+            </div>
+          </div>
+
+          <div class="settings-grid">
+            <div class="widget-card">
+              <div class="widget-head">
+                <h3>Profile Settings</h3>
+              </div>
+              <form id="profile-settings-form">
+                <div class="form-group"><label for="settings-name">Full Name</label><input type="text"
+                    id="settings-name" class="form-control" placeholder="Your name"></div>
+                <div class="form-group"><label for="settings-email">Email</label><input type="email" id="settings-email"
+                    class="form-control" placeholder="you@company.com"></div>
+                <button type="submit" class="btn btn-primary">Save Changes</button>
+              </form>
+            </div>
+
+            <div class="widget-card">
+              <div class="widget-head">
+                <h3>Notifications</h3>
+              </div>
+              <div class="toggle-row">
+                <div><strong>Email Notifications</strong><small>Receive updates via email</small></div><input
+                  type="checkbox" id="setting-email-notif">
+              </div>
+              <div class="toggle-row">
+                <div><strong>Project Notifications</strong><small>Alerts on project changes</small></div><input
+                  type="checkbox" id="setting-project-notif">
+              </div>
+              <div class="toggle-row">
+                <div><strong>Message Notifications</strong><small>Alerts on new messages</small></div><input
+                  type="checkbox" id="setting-message-notif">
+              </div>
+            </div>
+
+            <div class="widget-card">
+              <div class="widget-head">
+                <h3>Appearance</h3>
+              </div>
+              <div class="toggle-row">
+                <div><strong>Dark Mode</strong><small>Toggle site-wide dark theme</small></div><button
+                  class="icon-btn dark-mode-btn" aria-label="Toggle dark mode"><i
+                    class="fa-solid fa-moon theme-icon"></i></button>
+              </div>
+              <div class="toggle-row">
+                <div><strong>Compact Sidebar</strong><small>Collapse sidebar labels</small></div><input type="checkbox"
+                  id="setting-compact-sidebar">
+              </div>
+            </div>
+
+            <div class="widget-card">
+              <div class="widget-head">
+                <h3>Theme Comparison</h3>
+              </div>
+              <div class="theme-compare-grid">
+                <div class="theme-swatch-card">
+                  <h4 style="margin-bottom:12px;">Light Theme</h4>
+                  <div class="swatch-row"><span class="swatch-dot" style="background:#F8FAFC;"></span> Background
+                    #F8FAFC</div>
+                  <div class="swatch-row"><span class="swatch-dot" style="background:#FFFFFF;"></span> Card #FFFFFF
+                  </div>
+                  <div class="swatch-row"><span class="swatch-dot" style="background:#0F172A;"></span> Text #0F172A
+                  </div>
+                  <div class="swatch-row"><span class="swatch-dot" style="background:#2563EB;"></span> Primary #2563EB
+                  </div>
+                  <button class="btn btn-outline btn-sm btn-block" data-theme-select="light"
+                    style="margin-top:10px;">Use Light Theme</button>
+                </div>
+                <div class="theme-swatch-card">
+                  <h4 style="margin-bottom:12px;">Dark Theme</h4>
+                  <div class="swatch-row"><span class="swatch-dot" style="background:#0F172A;"></span> Background
+                    #0F172A</div>
+                  <div class="swatch-row"><span class="swatch-dot" style="background:#1E293B;"></span> Card #1E293B
+                  </div>
+                  <div class="swatch-row"><span class="swatch-dot" style="background:#F8FAFC;"></span> Text #F8FAFC
+                  </div>
+                  <div class="swatch-row"><span class="swatch-dot" style="background:#60A5FA;"></span> Primary #60A5FA
+                  </div>
+                  <button class="btn btn-primary btn-sm btn-block" data-theme-select="dark" style="margin-top:10px;">Use
+                    Dark Theme</button>
+                </div>
+              </div>
+              <div class="theme-preview-card">
+                <h4 style="margin-bottom:10px;">Live Preview</h4>
+                <button class="btn btn-primary btn-sm" style="margin-bottom:10px;">Button</button>
+                <p style="margin-bottom:6px;">Paragraph text sample for readability.</p>
+                <input class="form-control" placeholder="Input field" style="margin-bottom:10px;">
+                <div style="color:var(--success);font-size:0.85rem;">✓ Success message</div>
+                <div style="color:var(--warning);font-size:0.85rem;">⚠ Warning message</div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+      </main>
+    </div>
+  </div>
+
+  <!-- Generic modal used for add/edit forms -->
+  <div class="modal-overlay" id="generic-modal">
+    <div class="modal-box" id="generic-modal-body"></div>
+  </div>
+
+  <div id="cookie-banner">
+    <p>We use cookies to enhance your experience on our site. By continuing, you agree to our use of cookies.</p>
+    <div class="cookie-actions"><button class="btn btn-outline btn-sm"
+        data-cookie-action="declined">Decline</button><button class="btn btn-primary btn-sm"
+        data-cookie-action="accepted">Accept</button></div>
+  </div>
+
+  <div class="overlay-panel" id="command-palette">
+    <div class="overlay-box">
+      <div class="overlay-input-row"><i class="fa-solid fa-terminal"></i><input type="text" id="command-palette-input"
+          placeholder="Type a command or search..." autocomplete="off"></div>
+      <div class="overlay-results" id="command-palette-results"></div>
+      <div class="overlay-hint">Press <kbd>Ctrl</kbd> + <kbd>K</kbd> anytime to open</div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+  <script src="js/auth.js"></script>
+  <script src="js/dashboard.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      setTimeout(() => drawLineChart('revenue-chart-overview', [4200, 4600, 4100, 5200, 4900, 5600, 6100, 5800, 6300, 6700, 6400, 7100, 7400, 7200, 7800], '#2563EB'), 100);
+    });
+  </script>
+</body>
+
+</html>

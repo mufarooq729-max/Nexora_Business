@@ -1,0 +1,226 @@
+/* =========================================================
+   NEXORA — RESPONSIVE RULES
+   ========================================================= */
+
+@media (max-width: 1280px) {
+  .footer-grid {
+    grid-template-columns: 1.4fr 1fr 1fr 1fr;
+  }
+
+  .footer-grid .footer-col:nth-child(4) {
+    display: none;
+  }
+}
+
+@media (max-width: 1080px) {
+  .hero-inner {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .hero p.lead {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .hero-buttons,
+  .hero-trust {
+    justify-content: center;
+  }
+
+  .hero-visual {
+    height: 360px;
+    max-width: 480px;
+    margin: 0 auto;
+  }
+
+  .why-grid,
+  .about-grid,
+  .contact-layout,
+  .service-detail {
+    grid-template-columns: 1fr;
+  }
+
+  .service-detail-visual {
+    order: -1 !important;
+    height: 240px;
+  }
+
+  .services-grid,
+  .value-grid,
+  .pricing-grid,
+  .portfolio-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .team-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 900px) {
+  .main-nav {
+    display: none;
+  }
+
+  .hamburger {
+    display: flex;
+  }
+
+  .site-header .header-actions .btn {
+    display: none;
+  }
+
+  .timeline::before {
+    left: 20px;
+  }
+
+  .timeline-item,
+  .timeline-item:nth-child(even) {
+    width: 100%;
+    left: 0;
+    text-align: left;
+    padding-left: 50px;
+    padding-right: 0;
+  }
+
+  .timeline-item .timeline-dot,
+  .timeline-item:nth-child(even) .timeline-dot {
+    left: 12px;
+    right: auto;
+  }
+}
+
+@media (max-width: 768px) {
+  section {
+    padding: 70px 0;
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .services-grid,
+  .value-grid,
+  .pricing-grid,
+  .portfolio-grid,
+  .team-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .pricing-card.featured {
+    transform: none;
+  }
+
+  .why-list {
+    grid-template-columns: 1fr;
+  }
+
+  .auth-wrap {
+    grid-template-columns: 1fr;
+  }
+
+  .auth-visual {
+    display: none;
+  }
+
+  .cta-band {
+    padding: 40px 24px;
+  }
+
+  .stats-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  #toast-container {
+    left: 16px;
+    right: 16px;
+    top: 90px;
+  }
+
+  .toast {
+    min-width: 0;
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    padding: 0 16px;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+  }
+
+  .hero-buttons .btn,
+  .hero-buttons .btn-outline-light {
+    width: 100%;
+  }
+
+  .floating-card {
+    font-size: 0.75rem;
+    padding: 10px 12px;
+  }
+
+  .fc-1 {
+    left: 0;
+    top: -6px;
+  }
+
+  .fc-2 {
+    right: 0;
+  }
+
+  .fc-3 {
+    left: 0;
+  }
+
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .cta-band h2 {
+    font-size: 1.5rem;
+  }
+
+  .modal-meta {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 768px) {
+
+    .why-visual {
+        min-height: 350px;
+    }
+
+    .why-nexora-image {
+        height: 350px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .why-visual {
+        min-height: 280px;
+    }
+
+    .why-nexora-image {
+        height: 280px;
+        border-radius: 18px;
+    }
+}

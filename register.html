@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register | Nexora Business Solutions</title>
+  <meta name="description" content="Create your Nexora Business Solutions account.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+  <div id="loading-screen">
+    <div class="loader-logo">NEX<span>O</span>RA</div>
+    <div class="loader-bar"></div>
+  </div>
+
+  <div class="auth-wrap">
+    <div class="auth-visual">
+      <div class="auth-visual-content">
+        <i class="fa-solid fa-rocket"></i>
+        <h2 style="font-size:1.8rem;margin-bottom:12px;">Join Nexora Today</h2>
+        <p style="color:rgba(255,255,255,0.7);max-width:360px;margin:0 auto;">Create an account to track your projects,
+          invoices, and messages from your personal dashboard.</p>
+      </div>
+    </div>
+    <div class="auth-form-side">
+      <div class="auth-box">
+        <a href="index.html" class="logo"><span class="logo-main">NEX<span>O</span>RA</span><span
+            class="logo-sub">Business Solutions</span></a>
+        <h1>Create Account</h1>
+        <p>Fill in your details to get started.</p>
+
+        <form id="register-form" novalidate>
+          <div class="form-group">
+            <label for="r-name">Full Name</label>
+            <input type="text" id="r-name" class="form-control" placeholder="Jane Doe" required>
+            <span class="error-msg"></span>
+          </div>
+          <div class="form-group">
+            <label for="r-email">Email</label>
+            <input type="email" id="r-email" class="form-control" placeholder="jane@company.com" required>
+            <span class="error-msg"></span>
+          </div>
+          <div class="form-group">
+            <label for="r-password">Password</label>
+            <div class="password-wrap">
+              <input type="password" id="r-password" class="form-control" placeholder="At least 6 characters" required>
+              <button type="button" class="password-toggle" aria-label="Show password"><i
+                  class="fa-solid fa-eye"></i></button>
+            </div>
+            <span class="error-msg"></span>
+          </div>
+          <div class="form-group">
+            <label for="r-confirm">Confirm Password</label>
+            <div class="password-wrap">
+              <input type="password" id="r-confirm" class="form-control" placeholder="Re-enter password" required>
+              <button type="button" class="password-toggle" aria-label="Show password"><i
+                  class="fa-solid fa-eye"></i></button>
+            </div>
+            <span class="error-msg"></span>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block">Create Account</button>
+        </form>
+
+        <p class="auth-switch">Already have an account? <a href="login.html">Sign in</a></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+
+</html>

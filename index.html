@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nexora Business Solutions | Digital Innovation for Modern Business</title>
+  <meta name="description"
+    content="Nexora Business Solutions builds powerful digital experiences, intelligent solutions, and scalable technology that help modern businesses grow.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+  <a href="#main" class="skip-link">Skip to content</a>
+
+  <div id="loading-screen">
+    <div class="loader-logo">NEX<span>O</span>RA</div>
+    <div class="loader-bar"></div>
+  </div>
+  <div id="scroll-progress"></div>
+  <div class="custom-cursor"></div>
+
+  <!-- ===== HEADER ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo"><span class="logo-main">NEX<span>O</span>RA</span><span
+          class="logo-sub">Business Solutions</span></a>
+      <nav class="main-nav" aria-label="Primary">
+        <a href="index.html" class="nav-link" data-page="index.html">Home</a>
+        <a href="about.html" class="nav-link" data-page="about.html">About</a>
+        <a href="services.html" class="nav-link" data-page="services.html">Services</a>
+        <a href="portfolio.html" class="nav-link" data-page="portfolio.html">Portfolio</a>
+        <a href="faq.html" class="nav-link" data-page="faq.html">FAQ</a>
+        <a href="contact.html" class="nav-link" data-page="contact.html">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn dark-mode-btn" aria-label="Toggle dark mode"><i
+            class="fa-solid fa-moon theme-icon"></i></button>
+        <button class="icon-btn" data-open-search aria-label="Search"><i
+            class="fa-solid fa-magnifying-glass"></i></button>
+        <a href="login.html" class="btn btn-outline" data-auth-login>Login</a>
+        <a href="dashboard.html" class="btn btn-outline" data-auth-dashboard style="display:none;">Dashboard</a>
+        <a href="register.html" class="btn btn-primary magnetic">Get Started</a>
+        <button class="hamburger" aria-label="Open menu"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+  <div class="nav-overlay"></div>
+  <nav class="mobile-nav" aria-label="Mobile">
+    <button class="mobile-close icon-btn" aria-label="Close menu"><i class="fa-solid fa-xmark"></i></button>
+    <a href="index.html" data-page="index.html">Home</a>
+    <a href="about.html" data-page="about.html">About</a>
+    <a href="services.html" data-page="services.html">Services</a>
+    <a href="portfolio.html" data-page="portfolio.html">Portfolio</a>
+    <a href="faq.html" data-page="faq.html">FAQ</a>
+    <a href="contact.html" data-page="contact.html">Contact</a>
+    <a href="login.html" data-auth-login>Login</a>
+    <a href="dashboard.html" data-auth-dashboard style="display:none;">Dashboard</a>
+    <a href="register.html" class="btn btn-primary btn-block">Get Started</a>
+  </nav>
+
+  <main id="main">
+    <!-- ===== HERO ===== -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div>
+          <div class="hero-eyebrow"><i class="fa-solid fa-bolt"></i> Trusted by 80+ businesses worldwide</div>
+          <h1>Transform Your Business With Digital Innovation</h1>
+          <h1 style="margin-top:-10px;font-size:clamp(1.4rem,3vw,2rem);"><span class="hero-typed"
+              id="typed-text"></span><span class="typed-cursor">&nbsp;</span></h1>
+          <p class="lead">We build powerful digital experiences, intelligent solutions, and scalable technology that
+            help modern businesses grow.</p>
+          <div class="hero-buttons">
+            <a href="services.html" class="btn btn-primary magnetic">Explore Services <i
+                class="fa-solid fa-arrow-right"></i></a>
+            <a href="portfolio.html" class="btn-outline-light magnetic">View Our Work <i
+                class="fa-solid fa-play"></i></a>
+          </div>
+          <div class="hero-trust">
+            <div><strong>150+</strong><span>Projects Completed</span></div>
+            <div><strong>80+</strong><span>Happy Clients</span></div>
+            <div><strong>98%</strong><span>Satisfaction Rate</span></div>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-image-box">
+
+            <img src="assets/images/business-city.png" alt="Modern business city with digital analytics"
+              class="hero-business-image">
+
+            <div class="floating-stat stat-revenue">
+              <div class="stat-icon">
+                <i class="fas fa-chart-line"></i>
+              </div>
+
+              <div>
+                <strong>+32%</strong>
+                <span>Revenue</span>
+              </div>
+            </div>
+
+            <div class="floating-stat stat-growth">
+              <div class="stat-icon growth-icon">
+                <i class="fas fa-chart-bar"></i>
+              </div>
+
+              <div>
+                <strong>+48%</strong>
+                <span>Growth</span>
+              </div>
+            </div>
+
+            <div class="floating-stat stat-satisfaction">
+              <div class="stat-icon satisfaction-icon">
+                <i class="fas fa-smile"></i>
+              </div>
+
+              <div>
+                <strong>98%</strong>
+                <span>Client Satisfaction</span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+      <div class="scroll-cue">Scroll to explore<i class="fa-solid fa-chevron-down"></i></div>
+    </section>
+
+    <!-- ===== STATS ===== -->
+    <section class="stats-section" style="padding:70px 0;">
+      <div class="container stats-grid">
+        <div class="stat-item" data-reveal="fade-up">
+          <div class="stat-number"><span data-counter="150" data-suffix="+">0</span></div>
+          <div class="stat-label">Projects Completed</div>
+        </div>
+        <div class="stat-item" data-reveal="fade-up">
+          <div class="stat-number"><span data-counter="80" data-suffix="+">0</span></div>
+          <div class="stat-label">Happy Clients</div>
+        </div>
+        <div class="stat-item" data-reveal="fade-up">
+          <div class="stat-number"><span data-counter="25" data-suffix="+">0</span></div>
+          <div class="stat-label">Team Members</div>
+        </div>
+        <div class="stat-item" data-reveal="fade-up">
+          <div class="stat-number"><span data-counter="98" data-suffix="%">0</span></div>
+          <div class="stat-label">Client Satisfaction</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SERVICES PREVIEW ===== -->
+    <section id="services">
+      <div class="container">
+        <div class="section-header" data-reveal="fade-up">
+          <span class="eyebrow">What We Offer</span>
+          <h2>Solutions Built For <span class="text-gradient">Modern Business</span></h2>
+          <p>From strategy to execution, we deliver technology that drives measurable growth.</p>
+        </div>
+        <div class="services-grid">
+          <div class="service-card" data-reveal="fade-up">
+            <div class="service-icon"><i class="fa-solid fa-code"></i></div>
+            <h3>Web Development</h3>
+            <p>Fast, scalable, and secure websites and web apps tailored to your goals.</p><a
+              href="services.html#web-development" class="service-link">Learn More <i
+                class="fa-solid fa-arrow-right"></i></a>
+          </div>
+          <div class="service-card" data-reveal="fade-up">
+            <div class="service-icon"><i class="fa-solid fa-mobile-screen"></i></div>
+            <h3>Mobile App Development</h3>
+            <p>Native and cross-platform apps that keep your customers engaged.</p><a
+              href="services.html#mobile-development" class="service-link">Learn More <i
+                class="fa-solid fa-arrow-right"></i></a>
+          </div>
+          <div class="service-card" data-reveal="fade-up">
+            <div class="service-icon"><i class="fa-solid fa-pen-ruler"></i></div>
+            <h3>UI/UX Design</h3>
+            <p>Human-centered design that turns visitors into loyal customers.</p><a href="services.html#ui-ux-design"
+              class="service-link">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+          <div class="service-card" data-reveal="fade-up">
+            <div class="service-icon"><i class="fa-solid fa-bullhorn"></i></div>
+            <h3>Digital Marketing</h3>
+            <p>Data-driven campaigns that grow your reach and revenue.</p><a href="services.html#digital-marketing"
+              class="service-link">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+          <div class="service-card" data-reveal="fade-up">
+            <div class="service-icon"><i class="fa-solid fa-cloud"></i></div>
+            <h3>Cloud Solutions</h3>
+            <p>Reliable cloud infrastructure that scales with your business.</p><a href="services.html#cloud-solutions"
+              class="service-link">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+          <div class="service-card" data-reveal="fade-up">
+            <div class="service-icon"><i class="fa-solid fa-robot"></i></div>
+            <h3>AI & Automation</h3>
+            <p>Intelligent automation that saves time and cuts operational costs.</p><a
+              href="services.html#ai-automation" class="service-link">Learn More <i
+                class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== WHY CHOOSE US ===== -->
+    <section style="background:var(--surface);">
+      <div class="container why-grid">
+
+        <!-- 3rd Image -->
+        <div class="why-visual" data-reveal="fade-left">
+          <img src="assets/images/nexora-office.png" alt="Nexora Business Solutions" class="why-nexora-image">
+        </div>
+
+        <!-- Why Choose Nexora Content -->
+        <div data-reveal="fade-right">
+
+          <span class="eyebrow">Why Nexora</span>
+
+          <h2 style="font-size:clamp(1.8rem,3vw,2.4rem);margin-bottom:16px;">
+            Why Choose Nexora?
+          </h2>
+
+          <ul class="why-list">
+            <li>
+              <i class="fa-solid fa-circle-check"></i>
+              Experienced Team
+            </li>
+
+            <li>
+              <i class="fa-solid fa-circle-check"></i>
+              Modern Technology
+            </li>
+
+            <li>
+              <i class="fa-solid fa-circle-check"></i>
+              Transparent Pricing
+            </li>
+
+            <li>
+              <i class="fa-solid fa-circle-check"></i>
+              24/7 Support
+            </li>
+
+            <li>
+              <i class="fa-solid fa-circle-check"></i>
+              Fast Delivery
+            </li>
+
+            <li>
+              <i class="fa-solid fa-circle-check"></i>
+              Scalable Solutions
+            </li>
+          </ul>
+          <div class="progress-item">
+            <div class="p-label"><span>Web Development</span><span>95%</span></div>
+            <div class="progress-bar">
+              <div class="progress-bar-fill" data-value="95"></div>
+            </div>
+          </div>
+          <div class="progress-item">
+            <div class="p-label"><span>UI/UX Design</span><span>90%</span></div>
+            <div class="progress-bar">
+              <div class="progress-bar-fill" data-value="90"></div>
+            </div>
+          </div>
+          <div class="progress-item">
+            <div class="p-label"><span>Marketing</span><span>85%</span></div>
+            <div class="progress-bar">
+              <div class="progress-bar-fill" data-value="85"></div>
+            </div>
+          </div>
+          <div class="progress-item">
+            <div class="p-label"><span>AI Solutions</span><span>88%</span></div>
+            <div class="progress-bar">
+              <div class="progress-bar-fill" data-value="88"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SLIDER ===== -->
+    <section>
+      <div class="container">
+        <div class="section-header" data-reveal="fade-up"><span class="eyebrow">Success Stories</span>
+          <h2>Work That Speaks For Itself</h2>
+        </div>
+        <div class="slider" data-reveal="zoom-in">
+          <div class="slider-track">
+            <div class="slide">
+              <div class="slide-bg" style="background:linear-gradient(135deg,#2563EB,#7C3AED);"></div>
+              <div class="slide-content">
+                <h3>E-Commerce Platform</h3>
+                <p>Boosted online sales by 40% within 3 months of launch.</p>
+              </div>
+            </div>
+            <div class="slide">
+              <div class="slide-bg" style="background:linear-gradient(135deg,#06B6D4,#2563EB);"></div>
+              <div class="slide-content">
+                <h3>Healthcare Management System</h3>
+                <p>Streamlined operations for a growing clinic network.</p>
+              </div>
+            </div>
+            <div class="slide">
+              <div class="slide-bg" style="background:linear-gradient(135deg,#7C3AED,#06B6D4);"></div>
+              <div class="slide-content">
+                <h3>AI Customer Support</h3>
+                <p>Reduced response time by 65% with intelligent automation.</p>
+              </div>
+            </div>
+          </div>
+          <div class="slider-controls">
+            <button class="slider-arrow slider-prev" aria-label="Previous slide"><i
+                class="fa-solid fa-chevron-left"></i></button>
+            <button class="slider-arrow slider-next" aria-label="Next slide"><i
+                class="fa-solid fa-chevron-right"></i></button>
+          </div>
+          <div class="slider-dots"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== TESTIMONIALS ===== -->
+    <section style="background:var(--surface);overflow:hidden;">
+      <div class="container">
+        <div class="section-header" data-reveal="fade-up"><span class="eyebrow">Testimonials</span>
+          <h2>What Our Clients Say</h2>
+        </div>
+        <div style="overflow:hidden;" data-reveal="fade-up">
+          <div class="testimonial-track" style="transition:transform 0.6s ease;">
+            <div class="testimonial-card">
+              <div class="stars">★★★★★</div>
+              <p>"Nexora transformed our outdated platform into a modern, scalable system. The team was professional
+                from day one."</p>
+              <div class="testimonial-author">
+                <div class="testimonial-avatar">A</div>
+                <div><strong>Alex Johnson</strong><br><span
+                    style="color:var(--text-muted);font-size:0.85rem;">TechVision Ltd</span></div>
+              </div>
+            </div>
+            <div class="testimonial-card">
+              <div class="stars">★★★★★</div>
+              <p>"The AI automation solution saved our support team countless hours every week. Highly recommended."</p>
+              <div class="testimonial-author">
+                <div class="testimonial-avatar">P</div>
+                <div><strong>Priya Sharma</strong><br><span style="color:var(--text-muted);font-size:0.85rem;">Nova
+                    Healthcare</span></div>
+              </div>
+            </div>
+            <div class="testimonial-card">
+              <div class="stars">★★★★★</div>
+              <p>"Our delivery app launched on time and on budget, with an experience customers genuinely love."</p>
+              <div class="testimonial-author">
+                <div class="testimonial-avatar">D</div>
+                <div><strong>Daniel Reyes</strong><br><span
+                    style="color:var(--text-muted);font-size:0.85rem;">FoodieGo</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CLIENT LOGOS ===== -->
+    <section style="padding:60px 0;">
+      <div class="container">
+        <div class="logos-strip" data-reveal="fade-up">
+          <span>TechVision</span><span>Nova Healthcare</span><span>FoodieGo</span><span>Digital World</span><span>Smart
+            Solutions</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CTA ===== -->
+    <section style="padding-top:0;">
+      <div class="container">
+        <div class="cta-band" data-reveal="zoom-in">
+          <h2>Ready To Build Something Great?</h2>
+          <p>Let's discuss how Nexora can help your business grow with the right technology.</p>
+          <a href="contact.html" class="btn-outline-light magnetic">Start Your Project <i
+              class="fa-solid fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <span class="logo-main" style="color:#fff;">NEX<span>O</span>RA</span>
+        <p>We build powerful digital experiences, intelligent solutions, and scalable technology that help modern
+          businesses grow.</p>
+        <div class="footer-social">
+          <a href="https://linkedin.com" target="_blank" rel="noopener" aria-label="LinkedIn"><i
+              class="fa-brands fa-linkedin-in"></i></a>
+          <a href="https://github.com" target="_blank" rel="noopener" aria-label="GitHub"><i
+              class="fa-brands fa-github"></i></a>
+          <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook"><i
+              class="fa-brands fa-facebook-f"></i></a>
+          <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><i
+              class="fa-brands fa-instagram"></i></a>
+          <a href="https://x.com" target="_blank" rel="noopener" aria-label="X (Twitter)"><i
+              class="fa-brands fa-x-twitter"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="portfolio.html">Portfolio</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="services.html#web-development">Web Development</a></li>
+          <li><a href="services.html#mobile-development">Mobile Apps</a></li>
+          <li><a href="services.html#ui-ux-design">UI/UX Design</a></li>
+          <li><a href="services.html#ai-automation">AI & Automation</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Resources</h4>
+        <ul>
+          <li><a href="login.html">Login</a></li>
+          <li><a href="register.html">Register</a></li>
+          <li><a href="dashboard.html">Dashboard</a></li>
+          <li><a href="faq.html">Help Center</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Newsletter</h4>
+        <p style="font-size:0.85rem;color:rgba(255,255,255,0.55);margin-bottom:10px;">Get the latest updates from
+          Nexora.</p>
+        <form id="newsletter-form" class="newsletter-form"><input type="email" placeholder="Your email" required
+            aria-label="Email for newsletter"><button type="submit"><i class="fa-solid fa-paper-plane"></i></button>
+        </form>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>&copy; <span data-year></span> Nexora Business Solutions. All Rights Reserved.</span>
+      <div class="footer-bottom-links"><a href="#">Privacy Policy</a><a href="#">Terms & Conditions</a></div>
+    </div>
+  </footer>
+
+  <button id="back-to-top" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+  <!-- Search overlay -->
+  <div class="overlay-panel" id="search-overlay">
+    <div class="overlay-box">
+      <div class="overlay-input-row"><i class="fa-solid fa-magnifying-glass"></i><input type="text"
+          id="search-overlay-input" placeholder="Search pages, services, projects..." autocomplete="off"></div>
+      <div class="overlay-results" id="search-overlay-results"></div>
+      <div class="overlay-hint">Press <kbd>Esc</kbd> to close</div>
+    </div>
+  </div>
+  <!-- Command palette -->
+  <div class="overlay-panel" id="command-palette">
+    <div class="overlay-box">
+      <div class="overlay-input-row"><i class="fa-solid fa-terminal"></i><input type="text" id="command-palette-input"
+          placeholder="Type a command or search..." autocomplete="off"></div>
+      <div class="overlay-results" id="command-palette-results"></div>
+      <div class="overlay-hint">Press <kbd>Ctrl</kbd> + <kbd>K</kbd> anytime to open</div>
+    </div>
+  </div>
+
+  <!-- Cookie consent -->
+  <div id="cookie-banner">
+    <p>We use cookies to enhance your experience on our site. By continuing, you agree to our use of cookies.</p>
+    <div class="cookie-actions">
+      <button class="btn btn-outline btn-sm" data-cookie-action="declined">Decline</button>
+      <button class="btn btn-primary btn-sm" data-cookie-action="accepted">Accept</button>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+  <script src="js/home.js"></script>
+</body>
+
+</html>

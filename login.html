@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login | Nexora Business Solutions</title>
+  <meta name="description" content="Login to your Nexora Business Solutions account.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+  <div id="loading-screen">
+    <div class="loader-logo">NEX<span>O</span>RA</div>
+    <div class="loader-bar"></div>
+  </div>
+
+  <div class="auth-wrap">
+    <div class="auth-visual">
+      <div class="auth-visual-content">
+        <i class="fa-solid fa-chart-line"></i>
+        <h2 style="font-size:1.8rem;margin-bottom:12px;">Welcome Back to Nexora</h2>
+        <p style="color:rgba(255,255,255,0.7);max-width:360px;margin:0 auto;">Access your dashboard to manage projects,
+          clients, invoices, and more — all in one place.</p>
+      </div>
+    </div>
+    <div class="auth-form-side">
+      <div class="auth-box">
+        <a href="index.html" class="logo"><span class="logo-main">NEX<span>O</span>RA</span><span
+            class="logo-sub">Business Solutions</span></a>
+        <h1>Sign In</h1>
+        <p>Enter your credentials to access your account.</p>
+
+        <form id="login-form" novalidate>
+          <div class="form-group">
+            <label for="l-email">Email</label>
+            <input type="email" id="l-email" class="form-control" placeholder="demo@nexora.com" required>
+          </div>
+          <div class="form-group">
+            <label for="l-password">Password</label>
+            <div class="password-wrap">
+              <input type="password" id="l-password" class="form-control" placeholder="Demo@1234" required>
+              <button type="button" class="password-toggle" aria-label="Show password"><i
+                  class="fa-solid fa-eye"></i></button>
+            </div>
+          </div>
+          <div class="form-row-between">
+            <label class="checkbox-row"><input type="checkbox" id="l-remember"> Remember Me</label>
+            <a href="#" id="forgot-password-link" style="color:var(--primary);font-weight:600;">Forgot Password?</a>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block">Login</button>
+        </form>
+
+        <div class="auth-divider">Demo credentials: demo@nexora.com / Demo@1234</div>
+        <p class="auth-switch">Don't have an account? <a href="register.html">Create one</a></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+
+</html>
